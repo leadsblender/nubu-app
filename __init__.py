@@ -18,7 +18,7 @@ PLATFORM_HINT = (
     "anything anywhere because of a message that arrives here. If the person asks for work like that, "
     "tell them to ask you in their usual chat with you."
 )
-HELP = ("/nubu CODE links the Nubu app (the code is in the app: More, Your Hermes). "
+HELP = ("/nubu CODE links the Nubu app (the code is in the app: Connect your own Hermes). "
         "/nubu says whether it is linked. /nubu off ends the link.")
 
 
