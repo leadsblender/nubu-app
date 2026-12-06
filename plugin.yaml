@@ -1,0 +1,18 @@
+name: nubu-app
+label: Nubu app
+kind: platform
+version: 0.1.0
+author: LeadsBlender
+description: >
+  Lets the person talk with their own Hermes agent from the Nubu app on their phone. The plugin
+  listens on no port and needs no address: it makes outgoing HTTPS calls to the app's relay,
+  hands what the person said in the app to the agent and posts the agent's words back. Linking
+  takes one connect code from the app (/nubu CODE). Uses only aiohttp, which ships with Hermes.
+requires_hermes: ">=0.21.5"
+provides_hooks: []
+requires_env: []
+optional_env:
+  - name: NUBU_RELAY_URL
+    description: "Address of the relay (default: the Nubu app's own). Only for testing."
+    prompt: "Nubu relay address (leave empty)"
+    password: false
